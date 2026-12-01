@@ -8,7 +8,7 @@
 
 ## 部署到 Render
 
-此專案附有 `render.yaml`。將 GitHub 儲存庫連結至 Render 的 Blueprint，Render 會建立靜態網站；也可以新增 Static Site，設定 Publish Directory 為 `.`。
+此專案附有 `render.yaml`，可將 GitHub 儲存庫連結至 Render Blueprint 建立 Static Site。若已在 Render 建立 Docker 類型的 Web Service，專案也提供 `Dockerfile` 與 `nginx.conf`，建置後會由 Nginx 在 Render 預設的 10000 埠提供網站。
 
 ## 更新作品
 
