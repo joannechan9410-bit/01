@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f4f0e8">
+  <meta name="description" content="國立聯合大學文化創意與數位行銷學系得獎作品典藏與榮譽牆。">
+  <title>榮耀典藏 — 聯大文創系</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Serif+TC:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="聯大文創系首頁"><span class="brand-mark">文</span><span><b>國立聯合大學</b><small>文化創意與數位行銷學系</small></span></a>
+    <nav aria-label="主要導覽"><a href="#honors">榮譽牆</a><a href="#collection">作品典藏</a><a href="#about">關於系所</a></nav>
+    <a class="header-link" href="#collection">探索作品 <span>↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow"><span></span> NATIONAL UNITED UNIVERSITY · DCM</p><h1>每一份創意，<br>都值得<span>被看見。</span></h1><p class="hero-intro">從文化出發，讓想像落地。收藏聯大文創系歷屆學生的獲獎作品與創作故事，見證每一次勇敢的提案。</p><a class="button button-dark" href="#collection">瀏覽得獎作品 <span>↓</span></a></div>
+      <div class="hero-art" aria-label="作品創作情境插畫"><div class="art-stamp">IDEAS<br>IN MOTION</div><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-sun"></div><div class="art-card card-back">CULTURE<br>×<br>DESIGN</div><div class="art-card card-front"><span class="card-caption">創意的形狀</span><span class="card-symbol">✳</span><span class="card-caption bottom">MAKE IT MATTER — 2024</span></div><span class="art-note">FIG. 01 — CREATIVE PRACTICE</span></div>
+      <div class="hero-bottom"><span>讓在地文化，成為下一個靈感</span><span>25°06′N　121°00′E</span></div>
+    </section>
+
+    <section class="honors section-wrap" id="honors"><div class="section-heading"><div><p class="eyebrow">A LEGACY OF EXCELLENCE</p><h2>榮譽<span>牆</span></h2></div><p class="section-aside">每一座獎項背後，都是一段<br>反覆推敲、勇於實踐的旅程。</p></div>
+      <div class="honor-grid"><article class="honor-card featured"><span class="honor-year">2024</span><span class="laurel">✳</span><p class="award-type">全國競賽 · 金獎</p><h3>金點新秀設計獎</h3><p>年度最佳設計獎・產品設計類</p><div class="honor-foot"><span>林沛妤・陳昱安</span><span>↗</span></div></article><article class="honor-card"><span class="honor-year">2023</span><span class="laurel">✳</span><p class="award-type">國際競賽 · 入選</p><h3>放視大賞</h3><p>跨領域組・優選</p><div class="honor-foot"><span>黃子庭・張雅晴</span><span>↗</span></div></article><article class="honor-card"><span class="honor-year">2023</span><span class="laurel">✳</span><p class="award-type">全國競賽 · 銀獎</p><h3>新一代設計展</h3><p>包裝設計類・銀獎</p><div class="honor-foot"><span>周品妍</span><span>↗</span></div></article></div>
+      <p class="data-note">※ 榮譽牆目前展示示意資料，正式公開前請以系所核定之歷屆得獎紀錄替換。</p>
+    </section>
+
+    <section class="collection section-wrap" id="collection"><div class="section-heading"><div><p class="eyebrow">THE CREATIVE ARCHIVE</p><h2>得獎作品<span>典藏</span></h2></div><p class="section-aside">按關鍵字、年度或創作類別，<br>尋找那些閃閃發亮的點子。</p></div>
+      <div class="search-row"><label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="搜尋作品、作者或獎項…" aria-label="搜尋作品、作者或獎項"><kbd>⌘ K</kbd></label><span class="result-count" id="result-count" aria-live="polite"></span></div>
+      <div class="filters"><div class="filter-group" id="category-filters" aria-label="依類別篩選"><button class="filter active" data-category="全部">全部作品</button><button class="filter" data-category="視覺設計">視覺設計</button><button class="filter" data-category="品牌企劃">品牌企劃</button><button class="filter" data-category="數位創作">數位創作</button><button class="filter" data-category="文化策展">文化策展</button></div><label class="year-select"><span>年度</span><select id="year-filter" aria-label="依年度篩選"><option value="全部">全部年度</option></select></label></div>
+      <div class="works-grid" id="works-grid"></div><div class="empty-state" id="empty-state" hidden><span>⌕</span><h3>沒有找到符合的作品</h3><p>試試其他關鍵字或調整篩選條件。</p><button class="reset-button" id="reset-filters">清除所有篩選 ↗</button></div>
+      <p class="data-note">※ 作品、姓名及獎項資訊為網站展示用範例資料；正式上線前請取得學生同意並更新為經核實的歷屆作品。</p>
+    </section>
+
+    <section class="quote-band" id="about"><p class="eyebrow">CULTURE · CREATIVITY · CONNECTION</p><blockquote>「讓創意從土地長出，<br>讓作品帶著故事遠行。」</blockquote><span>國立聯合大學・文化創意與數位行銷學系</span></section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">文</span><span><b>聯大文創系</b><small>DESIGN WITH MEANING</small></span></a><span>苗栗市恭敬里聯大 1 號</span><span>© 2025 NUU DCM DEPARTMENT</span><a href="#home">回到頂端 ↑</a></footer>
+  <dialog id="work-dialog" class="work-dialog"><button class="dialog-close" aria-label="關閉">×</button><div class="dialog-art"></div><p class="eyebrow dialog-category"></p><h2 class="dialog-title"></h2><p class="dialog-description"></p><div class="dialog-meta"></div></dialog>
+  <script src="app.js"></script>
+</body>
+</html>
